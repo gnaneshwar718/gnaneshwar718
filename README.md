@@ -28,40 +28,15 @@
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gnaneshwar718&show_icons=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gnaneshwar718&theme=tokyonight" />
-</p>
 
----
 
-## 📌 Featured Projects
-
-👉 Add your best projects here (VERY IMPORTANT for grading)
-
-- 🔹 Project 1 – Short description  
-- 🔹 Project 2 – Short description  
-- 🔹 Project 3 – Short description  
-
----
-
-## 📫 Contact Me
+##  Contact Me
 
 - 📧 Email: **gnaneshwar718@gmail.com**
 
 ---
 
-## 🧠 Current Focus
-
-- Improving **React + API integration skills**
-- Learning **backend basics (Node.js / Supabase)**
-- Writing cleaner and scalable code
-
----
 
 ⭐️ From [gnaneshwar718](https://github.com/gnaneshwar718)
