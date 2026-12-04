@@ -12,13 +12,11 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 2025 Graduate  
-- 💼 Currently interning at **Quintype Technologies**
-- 🌱 Learning: **React, APIs, System Design Basics**
-- 💡 Interested in building **scalable frontend applications**
-- ⚡ Fun fact: I love solving real-world UI problems
+
+-  Currently interning at **Quintype Technologies**
+-  Learning: **React, APIs, System Design **
 
 ---
 
